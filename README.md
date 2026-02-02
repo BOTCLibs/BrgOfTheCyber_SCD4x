@@ -1,10 +1,6 @@
-<<<<<<< HEAD
-# BrgOfTheCyber_SCD4x
-Упрощенная библиотека для работы с датчиком CO2 SCD4x. Поддерживает только измерение CO2, без температуры и влажности.
-=======
 [![latest](https://img.shields.io/badge/release-v1.0.0-00DD00)](https://github.com/BOTCLibs/BrgOfTheCyber_SCD4x/releases/latest)
 [![Foo](https://img.shields.io/badge/%E2%82%BD%24%E2%82%AC%20%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-%D0%90%D0%B2%D1%82%D0%BE%D1%80%D0%B0-blue.svg?style=flat-square)](https://new.donatepay.ru/@m0ll1s)
-[![Foo](https://img.shields.io/badge/README-ENGLISH-blueviolet.svg?style=flat-square)]()  
+[![Foo](https://img.shields.io/badge/README-ENGLISH-blueviolet.svg?style=flat-square)](https://github-com.translate.goog/BOTCLibs/BrgOfTheCyber_SCD4x?_x_tr_sl=ru&_x_tr_tl=en)  
 
 
 # BrgOfTheCyber_SCD4x
@@ -199,4 +195,3 @@ void loop() {
 - Корректно ли работают ли встроенные примеры, в которых используются функции и конструкции, приводящие к багу в вашем коде.
 - Если Вы создавали свой код, с использованием данной библиотеки, тогда опишите: какой код загружался, что ожидалось, что на выходе получилось.
 - Желательно, приложите минимальный код, в котором наблюдается баг.
->>>>>>> b59cf4d (Загрузка библиотеки 1.0.0)

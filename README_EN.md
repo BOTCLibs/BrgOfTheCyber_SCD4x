@@ -1,6 +1,6 @@
 [![latest](https://img.shields.io/badge/release-v1.0.0-00DD00)](https://github.com/BOTCLibs/BrgOfTheCyber_SCD4x/releases/latest)
 [![Foo](https://img.shields.io/badge/%E2%82%BD%24%E2%82%AC%20Support-Autor-blue.svg?style=flat-square)](https://new.donatepay.ru/@m0ll1s)
-[![Foo](https://img.shields.io/badge/README-РУССКИЙ-blueviolet.svg?style=flat-square)]()  
+[![Foo](https://img.shields.io/badge/README-РУССКИЙ-blueviolet.svg?style=flat-square)](https://github-com.translate.goog/BOTCLibs/BrgOfTheCyber_SCD4x?_x_tr_sl=en&_x_tr_tl=ru)  
 
 
 # BrgOfTheCyber_SCD4x
