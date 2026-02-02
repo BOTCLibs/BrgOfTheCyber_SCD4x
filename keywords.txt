@@ -1,0 +1,11 @@
+#######################################
+# Syntax Coloring Mapping For BOTC_SCD4x
+#######################################
+
+BOTC_SCD4x	KEYWORD1
+
+begin	KEYWORD2
+stopPeriodicMeasurement	KEYWORD2
+getDataReadyStatus	KEYWORD2
+readMeasurement	KEYWORD2
+getCO2	KEYWORD2
